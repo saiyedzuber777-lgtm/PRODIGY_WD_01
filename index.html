@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Development Internship - Interactive Navigation Menu</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav id="main-nav">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="section">
+            <h1>Welcome to My Web Dev Internship Project</h1>
+            <p>This interactive nav demonstrates scroll effects and hover animations built during my web development internship. Scroll down!</p>
+        </section>
+        <section id="about" class="section">
+            <h1>About My Web Dev Journey</h1>
+            <p>During my web development internship, I learned HTML5, CSS3 Flexbox/Grid, and vanilla JavaScript for dynamic UIs like this nav menu.</p>
+        </section>
+        <section id="services" class="section">
+            <h1>Internship Projects & Skills</h1>
+            <p>Key skills: Responsive design, JS event listeners, CSS transitions. Projects include interactive menus, landing pages, and more.</p>
+        </section>
+        <section id="contact" class="section">
+            <h1>Contact for Web Dev Opportunities</h1>
+            <p>Email: saiyedzuber777@gmail.com | Excited for full-time web dev roles post-internship!</p>
+        </section>
+    </main>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^=\"#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+    <script src="../javascript/script.js"></script>
+</body>
+</html>
